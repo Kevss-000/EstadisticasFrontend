@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resumen de Calificaciones</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <header class="bg-primary text-white text-center py-4 mb-4 shadow">
+    <h1 class="m-0">Resumen de Calificaciones</h1>
+  </header>
+
+  <main class="container">
+
+    <!-- Formulario -->
+    <div class="card user-card mb-4 shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title mb-3 text-center">Agregar Calificación</h5>
+        <form id="formAgregar" class="row g-3">
+          <div class="col-md-3">
+            <label for="nombre" class="form-label">Nombre del estudiante</label>
+            <input type="text" class="form-control" id="nombre" required>
+          </div>
+          <div class="col-md-3">
+            <label for="materia" class="form-label">Materia</label>
+            <input type="text" class="form-control" id="materia" required>
+          </div>
+          <div class="col-md-2">
+            <label for="promedio" class="form-label">Promedio</label>
+            <input type="number" class="form-control" id="promedio" step="0.1" min="0" max="10" required>
+          </div>
+          <div class="col-md-2">
+            <label for="fecha" class="form-label">Fecha</label>
+            <input type="date" class="form-control" id="fecha" required>
+          </div>
+          <div class="col-md-2 d-flex align-items-end">
+            <button type="submit" class="btn btn-success w-100">Agregar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Botones -->
+    <div class="d-flex justify-content-end mb-3 gap-2">
+      <button id="btnCargarDatos" class="btn btn-info text-white">Cargar Datos Estadísticos</button>
+      <button id="btnExportarPDF" class="btn btn-danger">Exportar como PDF</button>
+    </div>
+
+    <!-- Spinner -->
+    <div id="spinner" class="text-center my-4 d-none">
+      <div class="spinner-border text-primary" role="status"></div>
+      <p class="mt-2 text-primary fw-semibold">Cargando datos estadísticos...</p>
+    </div>
+
+    <!-- Promedio general -->
+    <div class="card user-card mb-4 shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title text-center mb-3">Promedio General (máx. visual 5.0)</h5>
+        <div class="progress" style="height: 25px;">
+          <div id="barraPromedio" class="progress-bar bg-success" role="progressbar" style="width: 0%;">
+            0.0
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabla -->
+    <div class="card user-card shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title text-center mb-3">Listado de Calificaciones</h5>
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped" id="tablaCalificaciones">
+            <thead class="table-dark">
+              <tr>
+                <th>Nombre del Estudiante</th>
+                <th>Materia</th>
+                <th>Promedio</th>
+                <th>Fecha</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/libreria/jspdf.umd.min.js"></script>
+  <script src="/libreria/jspdf.plugin.autotable.min.js"></script>
+  <script src="/js/esto03.js"></script>
+</body>
+</html>

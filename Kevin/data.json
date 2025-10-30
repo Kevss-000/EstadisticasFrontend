@@ -1,0 +1,6 @@
+{
+  "apoyos": [
+    { "tipo": "Apoyo Académico", "cantidad": 70 },
+    { "tipo": "Apoyo Psicológico", "cantidad": 30 }
+  ]
+}

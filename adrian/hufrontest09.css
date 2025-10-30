@@ -1,0 +1,61 @@
+body {
+  font-family: "Fredoka", sans-serif;
+  text-align: center;
+  background: linear-gradient(200deg, #231bd1, #c8c2d4);
+  padding: 40px;
+  margin: 0;
+  min-height: 100vh;
+}
+
+h2 {
+  text-align: center;
+  color: #ffffff;
+  font-size: 2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+p {
+  color: #e0e0e0;
+  font-size: 1rem;
+}
+
+/* === TIPOS DE GRÁFICO === */
+
+.pie {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: conic-gradient(#4caf50 0% 83%, #f44336 83% 100%);
+  margin: 20px auto;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+  transition: background 0.3s ease;
+}
+
+.bar {
+  width: 300px;
+  height: 35px;
+  border-radius: 10px;
+  margin: 40px auto;
+  background: linear-gradient(to right, #4caf50 0% 83%, #f44336 83% 100%);
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  transition: background 0.3s ease;
+}
+
+.line {
+  width: 300px;
+  height: 100px;
+  margin: 40px auto;
+  background: linear-gradient(to top, #4caf50 0% 83%, #f44336 83% 100%);
+  clip-path: polygon(0 80%, 25% 60%, 50% 65%, 75% 45%, 100% 50%, 100% 100%, 0 100%);
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  transition: background 0.3s ease;
+}
+
+/* FOOTER */
+footer {
+  background: #7d6c9d;
+  border-top: 1px solid #8885b9;
+}

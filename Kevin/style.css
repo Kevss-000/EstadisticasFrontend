@@ -1,0 +1,78 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f6fa;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 420px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 8px;
+  font-size: 22px;
+  color: #222;
+}
+
+header p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+canvas {
+  width: 100%;
+  max-height: 300px;
+}
+
+.leyenda {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.color {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+}
+
+.color-academico {
+  background-color: #4285F4;
+}
+
+.color-psicologico {
+  background-color: #F4B400;
+}
+
+button {
+  margin-top: 25px;
+  padding: 10px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: #4285F4;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #3367D6;
+}

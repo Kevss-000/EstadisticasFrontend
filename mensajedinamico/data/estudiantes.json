@@ -1,0 +1,7 @@
+[
+  { "nombre": "Ana López", "curso": "Matemáticas" },
+  { "nombre": "Juan Pérez", "curso": "Ciencias" },
+  { "nombre": "María Gómez", "curso": "Historia" },
+  { "nombre": "Carlos Rodríguez", "curso": "Inglés" },
+  { "nombre": "Laura Torres", "curso": "Física" }
+]

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estadísticas de Apoyo Estudiantil</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>📊 Reporte de Apoyo Estudiantil</h1>
+      <p>Visualiza el porcentaje de solicitudes de apoyo académico y psicológico.</p>
+    </header>
+
+    <section class="grafico-section">
+      <canvas id="graficoApoyo"></canvas>
+      <div class="leyenda">
+        <div class="item">
+          <span class="color color-academico"></span>
+          <span>Apoyo Académico</span>
+        </div>
+        <div class="item">
+          <span class="color color-psicologico"></span>
+          <span>Apoyo Psicológico</span>
+        </div>
+      </div>
+      <button id="descargarBtn">📥 Descargar gráfico</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gráficos de Asistencia — HU-FRONT-EST01</title>
+
+  <!-- Chart.js y plugin DataLabels -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f8fafc;
+      margin: 0;
+      padding: 20px;
+      color: #0f172a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .container {
+      width: 500px;
+      background: #fff;
+      padding: 16px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+
+    canvas {
+      width: 100% !important;
+      height: 180px !important;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .mensaje {
+      margin-top: 8px;
+      font-size: 13px;
+      color: #475569;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      color: #475569;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Gráfico 1 -->
+  <div class="container">
+    <h1>📊 Asistencia Mensual (Enero – Junio)</h1>
+    <canvas id="graficoAsistencia1"></canvas>
+    <div class="mensaje">Datos simulados de asistencia del primer semestre.</div>
+  </div>
+
+  <!-- Gráfico 2 -->
+  <div class="container">
+    <h1>📈 Asistencia Mensual (Julio – Diciembre)</h1>
+    <canvas id="graficoAsistencia2"></canvas>
+    <div class="mensaje">Datos simulados de asistencia del segundo semestre.</div>
+  </div>
+
+  <footer>HU-FRONT-EST01 – Proyecto Integrador | Alejandro Rivera Sánchez</footer>
+
+  <script src="../controllers/HU-FRONT-EST01.js"></script>
+</body>
+</html>

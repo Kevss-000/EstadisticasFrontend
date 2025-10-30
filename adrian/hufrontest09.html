@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Gráfico Aprobados vs Reprobados</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="../assets/styles/hufrontest09.css" />
+
+    <!-- Fuente -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark fixed-top w-100"
+      style="background: linear-gradient(200deg, #231bd1, #7d6c9d)"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Menú</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Estudiantes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Docentes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Reportes</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container text-center mt-5 pt-5">
+      <h2>Proporción de Estudiantes</h2>
+
+      <!-- Selector de tipo de gráfico -->
+      <div class="mb-3">
+        <label for="tipoGrafico" class="form-label fw-bold">Tipo de gráfico:</label>
+        <select id="tipoGrafico" class="form-select w-50 mx-auto">
+          <option value="pie">Circular</option>
+          <option value="bar">Barra</option>
+          <option value="line">Línea</option>
+        </select>
+      </div>
+
+      <!-- Gráfico -->
+      <div id="grafico" class="pie"></div>
+
+      <strong><p id="textoAprobados"></p></strong>
+      <strong><p id="textoReprobados"></p></strong>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="container-fluid p-3 colorSecundario text-white fixed-bottom">
+      <section class="row">
+        <section class="col-12 col-md-6 text-end">
+          <h1>Class Room App</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit,
+            quo quam. Laborum repellat soluta voluptas qui dolorem!
+          </p>
+        </section>
+        <section class="col-12 col-md-6 border-start">
+          <h5>&copy; Todos los derechos reservados</h5>
+          <h5>Proyecto Integrador Nivel 2</h5>
+          <br />
+          <i class="bi bi-github fs-1"></i>
+          <i class="bi bi-whatsapp fs-1 mx-2"></i>
+        </section>
+      </section>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="../controllers/hufrontest09.js"></script>
+  </body>
+</html>
